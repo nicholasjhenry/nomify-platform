@@ -9,6 +9,6 @@
 Examples:
 
 ```
-fire-starter-staging-web
-fire-starter-staging-db
+nomify-staging-web
+nomify-staging-db
 ```
